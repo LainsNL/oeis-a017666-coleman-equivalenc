@@ -1,7 +1,13 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["PalomarTemplate.main_result"],
+  "theorem_names": [
+    "ColemanEquivalence.stewart_characterization",
+    "ColemanEquivalence.master_equivalence",
+    "ColemanEquivalence.coleman_a017666_iff_no_odd_multiperfect",
+    "ColemanEquivalence.coleman_four_way_equivalence",
+    "ColemanEquivalence.practical_of_tau_quotient"
+  ],
   "definition_names": [],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
   "enable_nanoda": true
