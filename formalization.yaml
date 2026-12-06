@@ -21,13 +21,29 @@ classification:
   msc2020: ["11A25", "11A05", "68V20"]
 
 sources:
-  - title: "Structural Equivalence of Jaycob Coleman's Practical Number Conjectures (OEIS A017666 & A007691) and Odd Multiply-Perfect Numbers"
+  - title: "Sums of distinct divisors"
     authors:
-      - "LainsNL"
-    type: "original-proof"
-    relationship: "other"
-    note: "Presents the master structural equivalence for multiplicative 1 <= f <= sigma, the four-way equivalence for OEIS A017666/A007691, and the unconditional tau-quotient theorem."
-    license: "Apache-2.0"
+      - "B. M. Stewart"
+    id: "https://doi.org/10.2307/2372651"
+    type: "article"
+    location: "American Journal of Mathematics 76 (1954), no. 4, 779-785"
+    relationship: "formalizes"
+    note: >-
+      Formalizes Stewart's classical characterization of practical numbers as
+      ColemanEquivalence.stewart_characterization. The other four headline theorems
+      (master_equivalence, coleman_a017666_iff_no_odd_multiperfect,
+      coleman_four_way_equivalence, and practical_of_tau_quotient) are new structural
+      equivalence and unconditional quotient results first presented by this project.
+  - title: "Sur une propriété des nombres naturels"
+    authors:
+      - "W. Sierpiński"
+    type: "article"
+    location: "Annali di Matematica Pura ed Applicata (4) 39 (1955), 69-74"
+    relationship: "formalizes"
+    note: >-
+      Independent classical proof of the practical-number characterization formalized in
+      ColemanEquivalence.stewart_characterization; all four remaining headline theorems are
+      first presented by this project.
   - title: "OEIS A017666: Denominator of sum of reciprocals of divisors of n"
     contributors:
       - name: "Jaycob Coleman"
@@ -36,13 +52,17 @@ sources:
     type: "web post"
     location: "https://oeis.org/A017666"
     relationship: "background"
-    note: "Source of Jaycob Coleman's Sep 27 2014 conjecture that a(n) practical implies n practical."
+    note: >-
+      Source of Jaycob Coleman's Sep 27 2014 conjecture that a(n) practical implies n practical.
+      The equivalence theorems relating this conjecture to odd multiply-perfect numbers and
+      general multiplicative quotients are first presented in this project.
     license: "CC-BY-SA-4.0"
   - title: "OEIS A005153: Practical numbers"
     id: "https://oeis.org/A005153"
     type: "web post"
     location: "https://oeis.org/A005153"
     relationship: "background"
+    note: "Background reference for the definition of practical numbers."
     license: "CC-BY-SA-4.0"
   - title: "OEIS A007691: Multiply-perfect numbers"
     contributors:
@@ -52,20 +72,10 @@ sources:
     type: "web post"
     location: "https://oeis.org/A007691"
     relationship: "background"
+    note: >-
+      Source of Jaycob Coleman's conjecture that every multiply-perfect number is practical.
+      The four-way equivalence in coleman_four_way_equivalence is first presented in this project.
     license: "CC-BY-SA-4.0"
-  - title: "Sums of distinct divisors"
-    authors:
-      - "B. M. Stewart"
-    id: "https://doi.org/10.2307/2372651"
-    type: "article"
-    location: "American Journal of Mathematics 76 (1954), no. 4, 779-785"
-    relationship: "background"
-  - title: "Sur une propriété des nombres naturels"
-    authors:
-      - "W. Sierpiński"
-    type: "article"
-    location: "Annali di Matematica Pura ed Applicata (4) 39 (1955), 69-74"
-    relationship: "background"
 
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures"
